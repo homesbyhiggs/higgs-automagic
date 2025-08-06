@@ -1,0 +1,43 @@
+baseURL = 'https://higgsautomagic.com'
+languageCode = 'en-us'
+title = 'Higgs Automagic - AI Automation That Just Works'
+theme = 'PaperMod'
+
+[params]
+env = "production"
+title = "Higgs Automagic"
+description = "AI automation systems that put hundreds of thousands back in your pocket"
+keywords = ["automation", "AI", "business automation", "process optimization"]
+author = "Higgs Automagic"
+
+[params.homeInfoParams]
+Title = "Stop Working IN Your Business 🚀"
+Content = "I build AI automation systems that put hundreds of thousands back in your pocket every year. Your business could be next."
+
+[[params.socialIcons]]
+name = "email"
+url = "mailto:hello@higgsautomagic.com"
+
+[[menu.main]]
+identifier = "services"
+name = "Services"
+url = "/services/"
+weight = 10
+
+[[menu.main]]
+identifier = "about"
+name = "About"
+url = "/about/"
+weight = 20
+
+[[menu.main]]
+identifier = "results"
+name = "Results"
+url = "/results/"
+weight = 30
+
+[[menu.main]]
+identifier = "contact"
+name = "Contact"
+url = "/contact/"
+weight = 40
